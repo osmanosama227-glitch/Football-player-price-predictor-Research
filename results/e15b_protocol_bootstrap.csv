@@ -1,0 +1,10 @@
+protocol,n_test,a,b,dRMSLE,lo95,hi95
+A known-player,5802,HistGB,no change,-0.1015,-0.1081,-0.0945
+A known-player,5802,HistGB,age baseline,-0.0364,-0.0418,-0.0309
+A known-player,5802,HistGB stats-only,no change,0.3098,0.2894,0.3315
+B player-disjoint,1189,HistGB,no change,-0.0898,-0.1049,-0.0749
+B player-disjoint,1189,HistGB,age baseline,-0.0342,-0.046,-0.0223
+B player-disjoint,1189,HistGB stats-only,no change,0.3189,0.278,0.3574
+C newly observed,1246,HistGB,no change,-0.1171,-0.135,-0.0991
+C newly observed,1246,HistGB,age baseline,-0.0646,-0.0788,-0.05
+C newly observed,1246,HistGB stats-only,no change,0.3312,0.2766,0.3816

@@ -1,0 +1,19 @@
+# Versions used to produce the results in the paper (Python 3.12). Newer versions may change numbers slightly.
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+catboost==1.2.10
+shap==0.54.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+requests==2.34.2
+openpyxl==3.1.5      # reads sofifa2019.xlsx in replicate_paper.py e9
+streamlit            # only for src/app.py (not used by the experiments)
+
+# only for e21 (sequence-model check)
+jax
+jaxlib
+optax

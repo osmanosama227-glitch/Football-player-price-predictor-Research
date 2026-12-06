@@ -1,0 +1,4 @@
+model,n_candidates,cv_rmsle_best,cv_rmsle_median,cv_rmsle_worst,test_rmsle_default,test_rmsle_tuned,tuned_minus_default,ci_lo95,ci_hi95,test_mae_default,test_mae_tuned,dir_acc_default,dir_acc_tuned,minutes
+HistGradientBoosting,40,0.4794,0.4805,0.4827,0.4718,0.4734,0.0015,0.0003,0.0027,1979291.5597,1986895.6033,74.7205,74.799,5.5763
+XGBoost,40,0.4786,0.4805,0.4937,0.4746,0.4733,-0.0013,-0.0031,0.0005,1988234.3109,1986385.3853,74.6421,75.1912,5.0831
+CatBoost,30,0.4781,0.4791,0.4853,0.4729,0.4732,0.0003,-0.0008,0.0013,1971492.0797,1977304.4657,75.3285,75.4069,6.5821

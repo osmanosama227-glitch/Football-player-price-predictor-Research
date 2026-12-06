@@ -1,0 +1,2 @@
+horizon_days,comparison,n_test,d_MAE_mean,d_MAE_lo95,d_MAE_hi95,d_RMSLE_mean,d_RMSLE_lo95,d_RMSLE_hi95,d_dir_acc_pct_mean,d_dir_acc_pct_lo95,d_dir_acc_pct_hi95
+365,HistGradientBoosting minus age-adjusted baseline,5802,-130199.5964,-180373.0139,-79937.167,-0.035,-0.0405,-0.0297,6.124,4.7642,7.4282

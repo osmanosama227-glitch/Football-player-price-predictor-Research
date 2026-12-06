@@ -1,0 +1,28 @@
+feature,mean_abs_shap_log_ratio,share_pct
+age,0.16475,31.77295
+value_trend,0.07311,14.0993
+log_prev_value,0.04822,9.29929
+league,0.03934,7.58624
+log_current_value,0.0271,5.226
+days_since_prev,0.02487,4.79608
+minutes,0.01782,3.43747
+log_prev2_value,0.01454,2.80353
+goals_per90,0.01204,2.32176
+height_in_cm,0.01128,2.17516
+career_apps,0.01103,2.12806
+career_minutes,0.01044,2.01303
+assists_per90,0.00852,1.64224
+apps,0.00837,1.61448
+position,0.00748,1.44332
+sub_position,0.00715,1.37988
+minutes_prev,0.00683,1.31751
+goals,0.00662,1.2759
+log_prev2_value (missing flag),0.00504,0.9717
+assists,0.00402,0.77454
+career_goals,0.00369,0.71187
+foot,0.00357,0.68938
+goals_prev,0.00166,0.32055
+log_prev_value (missing flag),0.00049,0.0948
+height_in_cm (missing flag),0.00025,0.04791
+days_since_prev (missing flag),0.00021,0.04051
+value_trend (missing flag),9e-05,0.01654

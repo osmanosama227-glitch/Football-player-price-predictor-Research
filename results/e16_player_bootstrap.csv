@@ -1,0 +1,3 @@
+comparison,n_rows,n_players,dRMSLE,lo95,hi95,dMAE_eur,dMAE_lo95,dMAE_hi95
+HistGB minus no change,5802,5796,-0.1015,-0.1083,-0.0948,-394540.7395,-451031.378,-335382.2818
+HistGB minus age baseline,5802,5796,-0.0365,-0.0417,-0.031,-137124.1725,-186766.1836,-81306.275

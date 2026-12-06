@@ -1,0 +1,16 @@
+features,model,protocol,horizon_days,n_train,n_test,n_train_players,n_test_players,pct_changed,n_changed,MAE_eur,RMSE_eur,R2,RMSLE,median_abs_pct_err,direction_acc_pct
+with_current_value,Naive (no change),A known-player temporal,365,55531,5802,15883,5796,87.8835,5099,2373832.2992,5578541.5784,0.831,0.5734,33.3333,62.7966
+with_current_value,Age-adjusted baseline,A known-player temporal,365,55531,5802,15883,5796,87.8835,5099,2116415.7323,5372970.6752,0.8432,0.5083,25.0,68.5232
+with_current_value,HistGradientBoosting,A known-player temporal,365,55531,5802,15883,5796,87.8835,5099,1979291.5597,5061923.1132,0.8609,0.4718,24.6978,74.7205
+with_current_value,CatBoost,A known-player temporal,365,55531,5802,15883,5796,87.8835,5099,1971492.0797,5019764.0087,0.8632,0.4729,24.701,75.3285
+stats_only,HistGradientBoosting,A known-player temporal,365,55531,5802,15883,5796,87.8835,5099,3690324.9798,9035518.6457,0.5567,0.8832,51.0276,57.8349
+with_current_value,Naive (no change),B player-disjoint temporal,365,44524,1189,12719,1189,87.3844,1039,2338225.3995,5438604.1071,0.8328,0.5574,33.3333,64.3888
+with_current_value,Age-adjusted baseline,B player-disjoint temporal,365,44524,1189,12719,1189,87.3844,1039,2123917.6062,5824895.6751,0.8082,0.502,25.0,68.9124
+with_current_value,HistGradientBoosting,B player-disjoint temporal,365,44524,1189,12719,1189,87.3844,1039,1860414.1994,4502087.894,0.8854,0.4679,23.8456,75.1684
+with_current_value,CatBoost,B player-disjoint temporal,365,44524,1189,12719,1189,87.3844,1039,1888774.54,4615069.8089,0.8796,0.47,24.4309,75.3609
+stats_only,HistGradientBoosting,B player-disjoint temporal,365,44524,1189,12719,1189,87.3844,1039,3574403.8973,8231289.3692,0.617,0.8769,50.7456,54.7642
+with_current_value,Naive (no change),C newly observed players,365,55531,1246,15883,1245,86.9181,1083,1930537.7207,5098606.5276,0.6013,0.7306,33.3333,41.6436
+with_current_value,Age-adjusted baseline,C newly observed players,365,55531,1246,15883,1245,86.9181,1083,1791696.7653,4735373.0289,0.6561,0.678,31.3393,61.3112
+with_current_value,HistGradientBoosting,C newly observed players,365,55531,1246,15883,1245,86.9181,1083,1766708.9,4528074.6191,0.6855,0.613,31.542,70.7295
+with_current_value,CatBoost,C newly observed players,365,55531,1246,15883,1245,86.9181,1083,1752565.6738,4498660.0051,0.6896,0.6157,31.1094,72.2068
+stats_only,HistGradientBoosting,C newly observed players,365,55531,1246,15883,1245,86.9181,1083,3000261.5366,7321440.5241,0.1778,1.0616,56.5881,55.6787

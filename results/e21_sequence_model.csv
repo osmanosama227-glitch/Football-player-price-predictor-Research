@@ -1,0 +1,6 @@
+model,RMSLE_seed_mean,RMSLE_seed_sd,ens_MAE_eur,ens_RMSE_eur,ens_R2,ens_RMSLE,ens_median_abs_pct_err,ens_direction_acc_pct
+GRU (12 valuations) + static,0.4802,0.0059,1969619.3188,5061982.4119,0.8609,0.477,24.3715,74.5833
+MLP (static only),0.4846,0.0012,1967245.7103,5080832.1698,0.8598,0.4811,24.289,74.446
+HistGradientBoosting,,,1979291.5597,5061923.1132,0.8609,0.4718,24.6978,74.7205
+Age-adjusted baseline,,,2116415.7323,5372970.6752,0.8432,0.5083,25.0,68.5232
+Naive (no change),,,2373832.2992,5578541.5784,0.831,0.5734,33.3333,62.7966

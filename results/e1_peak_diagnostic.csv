@@ -1,0 +1,17 @@
+model,features,group,n,R2,MAE_eur,median_abs_pct_err
+CatBoost,without_peak_value,at_peak,1226,0.6948,2018168.0786,63.9721
+CatBoost,without_peak_value,below_peak,4436,0.7056,991549.4915,75.4566
+CatBoost,with_peak_value,at_peak,1226,0.9269,834340.3163,27.6886
+CatBoost,with_peak_value,below_peak,4436,0.8493,645437.0978,47.5712
+XGBoost,without_peak_value,at_peak,1226,0.6818,1935914.1568,60.0847
+XGBoost,without_peak_value,below_peak,4436,0.6987,1003127.6492,73.5301
+XGBoost,with_peak_value,at_peak,1226,0.8907,936765.0308,27.9352
+XGBoost,with_peak_value,below_peak,4436,0.8504,638520.9759,44.1274
+HistGradientBoosting,without_peak_value,at_peak,1226,0.6352,2000255.8627,61.2015
+HistGradientBoosting,without_peak_value,below_peak,4436,0.7183,956179.6871,63.98
+HistGradientBoosting,with_peak_value,at_peak,1226,0.8517,943834.8348,25.7197
+HistGradientBoosting,with_peak_value,below_peak,4436,0.8608,624704.0439,46.1139
+Random Forest,without_peak_value,at_peak,1226,0.6068,2152612.1941,58.8692
+Random Forest,without_peak_value,below_peak,4436,0.7061,976273.1853,63.5433
+Random Forest,with_peak_value,at_peak,1226,0.915,831374.5514,16.9021
+Random Forest,with_peak_value,below_peak,4436,0.8264,652309.3327,42.2205

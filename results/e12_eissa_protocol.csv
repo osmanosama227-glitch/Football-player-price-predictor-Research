@@ -1,0 +1,4 @@
+protocol,learning_rate,best_iteration,trees,R2,MAE,RMSE
+A. early stopping on the test set (protocol of [1]),0.0714,894.0,895,0.9389,881268.8148,2350735.703
+"B. no early stopping, 1000 iterations",0.0575,,1000,0.9387,882499.9147,2354909.0075
+C. early stopping on a validation split of the training data,0.0696,770.0,771,0.9378,888833.492,2370837.5913

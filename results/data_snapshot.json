@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "players": 50149,
+    "valuations": 656301,
+    "appearances": 1894350,
+    "valuations_to": "2026-06-12",
+    "appearances_from": "2012-07",
+    "appearances_to": "2026-06"
+  },
+  "sha256": {
+    "players": "d22e407981d5b51a79bf8ff59835729f3526f7dc3495a6d8ed2f852ed2e86403",
+    "player_valuations": "608e32e5ad2231074f3505c469ad727be66d7e6efda6af918afd85379439631d",
+    "appearances": "e096c2b158fc3d52c4550526c4d4850dd62f31007652f4bcae112eadb1646802"
+  }
+}

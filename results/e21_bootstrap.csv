@@ -1,0 +1,5 @@
+a,b,d_MAE_mean,d_MAE_lo95,d_MAE_hi95,d_RMSLE_mean,d_RMSLE_lo95,d_RMSLE_hi95,d_dir_acc_pct_mean,d_dir_acc_pct_lo95,d_dir_acc_pct_hi95
+GRU (12 valuations) + static,HistGradientBoosting,-10064.3941,-38503.1696,18499.7902,0.0051,0.0024,0.0082,-0.1395,-0.9441,0.636
+GRU (12 valuations) + static,MLP (static only),2113.0139,-11113.0806,15870.1198,-0.0041,-0.0053,-0.0027,0.1336,-0.4554,0.7591
+MLP (static only),HistGradientBoosting,-12177.4081,-45311.4016,19225.3805,0.0092,0.0062,0.0126,-0.2731,-1.0834,0.5695
+GRU (12 valuations) + static,Age-adjusted baseline,-145745.2512,-199869.7421,-94767.8541,-0.0312,-0.0358,-0.0265,6.0414,4.7872,7.3624

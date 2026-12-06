@@ -1,0 +1,27 @@
+# Python / tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+catboost_info/
+.DS_Store
+*.log
+
+# Secrets (API keys belong in environment variables, never in the repo)
+.env
+.env.*
+
+# Data: large or third-party files are downloaded locally, never committed
+data/raw/
+data/processed/
+
+# Trained models and caches
+models/*.joblib
+models/*.pkl
+*.pkl
+
+# Local zip backup - not committed
+*.zip
+
+# Local rar backup - not committed
+*.rar
+

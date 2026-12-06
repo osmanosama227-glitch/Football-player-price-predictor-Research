@@ -1,0 +1,7 @@
+tolerance_days,group,n,share_pct,median_current_value_eur,median_age,share_last_change_fall_pct,share_under_1M_pct,share_age_30plus_pct,median_minutes
+60,retained (has future valuation),57217,75.528,1500000.0,26.379,35.09,37.819,21.574,1412.0
+60,dropped out (none within window),18539,24.472,600000.0,27.518,43.27,61.514,33.562,968.0
+120,retained (has future valuation),66181,87.362,1500000.0,26.355,35.121,38.97,21.638,1374.0
+120,dropped out (none within window),9574,12.638,400000.0,29.091,50.687,75.736,44.339,813.0
+180,retained (has future valuation),64925,90.398,1500000.0,26.42,35.306,40.716,22.172,1357.0
+180,dropped out (none within window),6896,9.602,400000.0,29.625,53.088,78.074,47.593,783.0

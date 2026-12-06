@@ -1,0 +1,4 @@
+horizon_days,n_all,n_train,n_test,cutoff,median_target_gap_days,mean_target_gap_days,pct_target_within_30d_of_horizon,pct_target_within_15d_of_horizon,pct_changed_test,n_changed_test
+30,89221,75795,13426,2025-06-11,0.0,0.1665,100.0,0.1356,0.0074,1
+60,89221,75795,13426,2025-06-11,0.0,18.0111,8.0609,1.2374,13.7048,1840
+120,89221,74637,13426,2025-06-11,156.0,126.8827,19.0112,7.8558,34.5077,4633

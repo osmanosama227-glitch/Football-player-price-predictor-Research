@@ -1,0 +1,7 @@
+a,b,d_MAE_mean,d_MAE_lo95,d_MAE_hi95,d_RMSLE_mean,d_RMSLE_lo95,d_RMSLE_hi95,d_dir_acc_pct_mean,d_dir_acc_pct_lo95,d_dir_acc_pct_hi95
+Momentum (repeat last change),Naive (no change),-6671.6341,-94833.3669,88134.2568,-0.0324,-0.0414,-0.0226,4.6839,2.9047,6.4381
+Damped momentum,Naive (no change),-132580.1392,-162691.2765,-100620.554,-0.0375,-0.0419,-0.033,4.6839,2.9047,6.4381
+Age + damped momentum,Age-adjusted baseline,-51853.3533,-76002.8545,-27581.4462,-0.0194,-0.0225,-0.0162,4.9138,3.9026,5.976
+HistGradientBoosting,Momentum (repeat last change),-387032.0335,-479809.0418,-308953.5936,-0.069,-0.0778,-0.061,7.1958,5.9345,8.4483
+HistGradientBoosting,Damped momentum,-261123.5285,-306538.7831,-218918.445,-0.064,-0.0703,-0.0585,7.1958,5.9345,8.4483
+HistGradientBoosting,Age + damped momentum,-83827.5037,-133234.174,-40619.3664,-0.017,-0.0224,-0.0125,1.2671,0.3759,2.1774

@@ -1,0 +1,4 @@
+horizon_days,best_model,d_MAE_mean,d_MAE_lo95,d_MAE_hi95,d_RMSLE_mean,d_RMSLE_lo95,d_RMSLE_hi95,dir_acc_mean,dir_acc_lo95,dir_acc_hi95,dir_acc_naive_majority_mean,dir_acc_naive_majority_lo95,dir_acc_naive_majority_hi95
+182,CatBoost,-170301.3715,-208451.7956,-129656.1019,-0.0528,-0.0573,-0.0481,0.7813,0.77,0.7923,0.6137,0.5996,0.6273
+365,HistGradientBoosting,-393703.6676,-451397.0069,-339609.2351,-0.1015,-0.1081,-0.0945,0.7471,0.7345,0.7593,0.6283,0.6151,0.6415
+730,CatBoost,-907031.1785,-1029126.6935,-792302.072,-0.1792,-0.1905,-0.1675,0.7384,0.7258,0.7516,0.6263,0.6122,0.6404

@@ -1,0 +1,4 @@
+subset,n,dSpearman_gb_minus_age,lo95,hi95,dPrecision_gb_minus_age,p_lo95,p_hi95
+all players,5802,0.1006,0.0859,0.1155,0.079,0.0465,0.1138
+under 23,1334,0.2133,0.156,0.2679,0.0804,0.0,0.1654
+"under 23, value >= 1M",888,0.2082,0.1376,0.2787,0.0452,-0.0562,0.1573

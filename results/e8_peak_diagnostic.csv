@@ -1,0 +1,7 @@
+config,group,n,MAE,median_abs_pct_err
+A. Paper setup (all 21 features),at_peak (current = highest),973,648251.613,21.426
+A. Paper setup (all 21 features),below_peak,1178,1103905.832,33.766
+B. minus highest_value,at_peak (current = highest),973,2117681.587,71.876
+B. minus highest_value,below_peak,1178,1778369.557,66.693
+D. minus highest_value and identifiers,at_peak (current = highest),973,2187114.497,75.053
+D. minus highest_value and identifiers,below_peak,1178,1774556.536,65.221

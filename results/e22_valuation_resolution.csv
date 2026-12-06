@@ -1,0 +1,9 @@
+metric,value
+median days to next valuation (2017+),164.0
+p25 days to next valuation,111.0
+p75 days to next valuation,191.0
+% of valuations re-issued within 30 days (2017+),0.36
+% of valuations re-issued within 60 days (2017+),2.7
+% of valuations re-issued within 120 days (2017+),29.06
+% of valuations re-issued within 182 days (2017+),67.33
+% of valuations re-issued within 365 days (2017+),97.14

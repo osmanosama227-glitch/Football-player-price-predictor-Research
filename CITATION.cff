@@ -1,0 +1,11 @@
+﻿cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Football Player Market Value Forecaster"
+type: software
+authors:
+  - family-names: "Hegazy"
+    given-names: "Osman"
+repository-code: "https://github.com/osmanosama227-glitch/Football-player-price-predictor-Research"
+license: MIT
+# Add: version, date-released, and the paper's DOI/preprint link once available.
+

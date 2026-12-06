@@ -1,0 +1,18 @@
+horizon_days,target_def,protocol,n_train,n_test,n_test_players,pct_changed,n_changed,actual_gap_median_days,actual_gap_p10_days,actual_gap_p90_days,model,features,MAE_eur,RMSE_eur,R2,RMSLE,median_abs_pct_err,direction_acc_pct,d_RMSLE_vs_naive,d_RMSLE_vs_naive_lo95,d_RMSLE_vs_naive_hi95,d_RMSLE_vs_age,d_RMSLE_vs_age_lo95,d_RMSLE_vs_age_hi95
+60,in_force,A known-player temporal,157785,15841,7662,1.2499,198,60.0,60.0,60.0,Naive (no change),with_current_value,46518.5279,570161.0682,0.9983,0.0279,0.0,57.0707,,,,,,
+60,in_force,A known-player temporal,157785,15841,7662,1.2499,198,60.0,60.0,60.0,Age-adjusted baseline,with_current_value,46518.5279,570161.0682,0.9983,0.0279,0.0,53.0303,,,,,,
+60,in_force,A known-player temporal,157785,15841,7662,1.2499,198,60.0,60.0,60.0,HistGradientBoosting,with_current_value,100299.8319,620340.5379,0.998,0.0303,0.2303,83.8384,0.0024,0.0018,0.0031,0.0024,0.0018,0.0031
+60,in_force,A known-player temporal,157785,15841,7662,1.2499,198,60.0,60.0,60.0,HistGradientBoosting,stats_only,3381214.4982,7619696.3323,0.6984,0.782,45.6069,51.5152,,,,,,
+60,in_force,A known-player temporal,157785,15841,7662,1.2499,198,60.0,60.0,60.0,CatBoost,with_current_value,87199.6671,573909.176,0.9983,0.0291,0.2974,85.3535,,,,,,
+60,in_force,B player-disjoint temporal,126165,3114,1513,1.124,35,60.0,60.0,60.0,Naive (no change),with_current_value,49646.7566,655028.4721,0.998,0.0262,0.0,54.2857,,,,,,
+60,in_force,B player-disjoint temporal,126165,3114,1513,1.124,35,60.0,60.0,60.0,Age-adjusted baseline,with_current_value,49646.7566,655028.4721,0.998,0.0262,0.0,54.2857,,,,,,
+60,in_force,B player-disjoint temporal,126165,3114,1513,1.124,35,60.0,60.0,60.0,HistGradientBoosting,with_current_value,82111.1418,661051.465,0.9979,0.0276,0.2032,77.1429,0.0015,0.0003,0.0029,0.0015,0.0003,0.0029
+60,in_force,B player-disjoint temporal,126165,3114,1513,1.124,35,60.0,60.0,60.0,HistGradientBoosting,stats_only,3463218.3694,8269695.7324,0.6758,0.8098,48.5565,51.4286,,,,,,
+60,in_force,C newly observed players,157785,2562,1583,0.5074,13,60.0,60.0,60.0,Naive (no change),with_current_value,10362.9977,203043.2978,0.9989,0.0348,0.0,15.3846,,,,,,
+60,in_force,C newly observed players,157785,2562,1583,0.5074,13,60.0,60.0,60.0,Age-adjusted baseline,with_current_value,10362.9977,203043.2978,0.9989,0.0348,0.0,38.4615,,,,,,
+60,in_force,C newly observed players,157785,2562,1583,0.5074,13,60.0,60.0,60.0,HistGradientBoosting,with_current_value,63240.4122,295971.3281,0.9976,0.0405,0.3913,92.3077,0.0059,0.003,0.0098,0.0059,0.003,0.0098
+60,in_force,C newly observed players,157785,2562,1583,0.5074,13,60.0,60.0,60.0,HistGradientBoosting,stats_only,2144578.3274,4995618.0012,0.3152,0.965,50.0464,53.8462,,,,,,
+60,in_force,"A, famous (value >= 20M EUR)",157785,1780,746,5.4494,97,60.0,60.0,60.0,Naive (no change),with_current_value,315168.5393,1602491.0384,0.9953,0.04,0.0,50.5155,,,,,,
+60,in_force,"A, famous (value >= 20M EUR)",157785,1780,746,5.4494,97,60.0,60.0,60.0,Age-adjusted baseline,with_current_value,315168.5393,1602491.0384,0.9953,0.04,0.0,54.6392,,,,,,
+60,in_force,"A, famous (value >= 20M EUR)",157785,1780,746,5.4494,97,60.0,60.0,60.0,HistGradientBoosting,with_current_value,605572.0519,1749096.7431,0.9944,0.0439,0.2696,76.2887,0.0039,0.0029,0.005,0.0039,0.0029,0.005
+60,in_force,"A, famous (value >= 20M EUR)",157785,1780,746,5.4494,97,60.0,60.0,60.0,HistGradientBoosting,stats_only,16103854.032,20975374.3908,0.1916,0.8322,43.7399,49.4845,,,,,,

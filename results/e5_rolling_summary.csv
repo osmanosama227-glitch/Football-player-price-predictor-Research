@@ -1,0 +1,6 @@
+model,RMSLE_mean,RMSLE_sd,MAE_mean,dir_acc_mean,years_beating_naive,n_years,wilcoxon_p_vs_naive
+CatBoost,0.4776,0.0245,1821376.9515,71.8506,8.0,8.0,0.0078
+HGB stats-only,0.8784,0.0292,3349433.8595,54.7927,0.0,8.0,0.0078
+HistGradientBoosting,0.4794,0.0263,1826288.1135,71.8721,8.0,8.0,0.0078
+Naive (no change),0.5569,0.0255,2049494.1185,63.3553,,,
+Ridge,0.4822,0.0269,1818389.7386,71.5175,8.0,8.0,0.0078

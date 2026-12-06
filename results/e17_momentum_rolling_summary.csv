@@ -1,0 +1,7 @@
+model,RMSLE_mean,years_beating_naive,years_beating_age,years_gb_beats_it
+Age + damped momentum,0.4892,8,8,7
+Age-adjusted baseline,0.5039,8,0,8
+Damped momentum,0.5276,8,0,8
+HistGradientBoosting,0.4794,8,8,0
+Momentum (repeat last change),0.5492,5,0,8
+Naive (no change),0.5569,0,0,8

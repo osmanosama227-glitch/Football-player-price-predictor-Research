@@ -1,0 +1,5 @@
+sampling,model,MAE_eur,RMSE_eur,R2,RMSLE,median_abs_pct_err,direction_acc_pct,n_train,n_test,dRMSLE_vs_naive,dRMSLE_vs_naive_lo95,dRMSLE_vs_naive_hi95,dRMSLE_vs_age,dRMSLE_vs_age_lo95,dRMSLE_vs_age_hi95
+first valuation of year,Naive (no change),2842432.9692,6515754.9114,0.7976,0.6265,37.5,63.1094,59264,5035,,,,,,
+first valuation of year,Age-adjusted baseline,2590366.6433,6501143.8428,0.7985,0.5507,28.5714,69.1081,59264,5035,,,,,,
+first valuation of year,HistGradientBoosting,2414192.0604,5886751.2123,0.8348,0.5153,27.262,74.0508,59264,5035,-0.1109,-0.1203,-0.1024,-0.0353,-0.0417,-0.0297
+first valuation of year,CatBoost,2394789.8218,5833665.6436,0.8378,0.513,26.9301,73.9384,59264,5035,,,,,,

@@ -1,0 +1,71 @@
+method,group_type,group,n,coverage,mean_width_log
+Split conformal (HistGB mean),age band,26-29,1707,0.9233,1.4222
+Split conformal (HistGB mean),age band,30+,1221,0.9533,1.4222
+Split conformal (HistGB mean),age band,21-25,2378,0.86,1.4222
+Split conformal (HistGB mean),age band,<21,496,0.7641,1.4222
+Split conformal (HistGB mean),current value,<1M,1952,0.8899,1.4222
+Split conformal (HistGB mean),current value,1-5M,2097,0.8789,1.4222
+Split conformal (HistGB mean),current value,5-20M,1198,0.8765,1.4222
+Split conformal (HistGB mean),current value,>=20M,555,0.9622,1.4222
+Split conformal (HistGB mean),league group,other leagues,3588,0.8974,1.4222
+Split conformal (HistGB mean),league group,top-5 leagues,2214,0.878,1.4222
+Split conformal (HistGB mean),position,Defender,2005,0.8963,1.4222
+Split conformal (HistGB mean),position,Midfield,1712,0.8896,1.4222
+Split conformal (HistGB mean),position,Goalkeeper,493,0.8702,1.4222
+Split conformal (HistGB mean),position,Attack,1592,0.8888,1.4222
+CQR (HistGB quantiles),age band,26-29,1707,0.8951,1.2941
+CQR (HistGB quantiles),age band,30+,1221,0.9222,1.213
+CQR (HistGB quantiles),age band,21-25,2378,0.8865,1.5251
+CQR (HistGB quantiles),age band,<21,496,0.8589,1.8603
+CQR (HistGB quantiles),current value,<1M,1952,0.894,1.4327
+CQR (HistGB quantiles),current value,1-5M,2097,0.897,1.5027
+CQR (HistGB quantiles),current value,5-20M,1198,0.8781,1.39
+CQR (HistGB quantiles),current value,>=20M,555,0.9189,1.129
+CQR (HistGB quantiles),league group,other leagues,3588,0.9061,1.4516
+CQR (HistGB quantiles),league group,top-5 leagues,2214,0.8749,1.3691
+CQR (HistGB quantiles),position,Defender,2005,0.9012,1.4053
+CQR (HistGB quantiles),position,Midfield,1712,0.8914,1.4155
+CQR (HistGB quantiles),position,Goalkeeper,493,0.8864,1.4245
+CQR (HistGB quantiles),position,Attack,1592,0.8907,1.4424
+Raw quantile regression (no calibration),age band,26-29,1707,0.8817,1.2245
+Raw quantile regression (no calibration),age band,30+,1221,0.9083,1.1435
+Raw quantile regression (no calibration),age band,21-25,2378,0.8734,1.4555
+Raw quantile regression (no calibration),age band,<21,496,0.8448,1.7907
+Raw quantile regression (no calibration),current value,<1M,1952,0.8822,1.3631
+Raw quantile regression (no calibration),current value,1-5M,2097,0.8856,1.4331
+Raw quantile regression (no calibration),current value,5-20M,1198,0.8589,1.3204
+Raw quantile regression (no calibration),current value,>=20M,555,0.9045,1.0594
+Raw quantile regression (no calibration),league group,other leagues,3588,0.8941,1.382
+Raw quantile regression (no calibration),league group,top-5 leagues,2214,0.8591,1.2995
+Raw quantile regression (no calibration),position,Defender,2005,0.8908,1.3357
+Raw quantile regression (no calibration),position,Midfield,1712,0.8773,1.3459
+Raw quantile regression (no calibration),position,Goalkeeper,493,0.8702,1.3549
+Raw quantile regression (no calibration),position,Attack,1592,0.875,1.3728
+Mondrian conformal by age band,age band,26-29,1707,0.8998,1.2966
+Mondrian conformal by age band,age band,30+,1221,0.9173,1.1481
+Mondrian conformal by age band,age band,21-25,2378,0.8848,1.5324
+Mondrian conformal by age band,age band,<21,496,0.9093,2.2487
+Mondrian conformal by age band,current value,<1M,1952,0.8934,1.4302
+Mondrian conformal by age band,current value,1-5M,2097,0.8827,1.4255
+Mondrian conformal by age band,current value,5-20M,1198,0.9015,1.4707
+Mondrian conformal by age band,current value,>=20M,555,0.9658,1.4984
+Mondrian conformal by age band,league group,other leagues,3588,0.9066,1.4492
+Mondrian conformal by age band,league group,top-5 leagues,2214,0.8844,1.434
+Mondrian conformal by age band,position,Defender,2005,0.9062,1.4301
+Mondrian conformal by age band,position,Midfield,1712,0.9054,1.4668
+Mondrian conformal by age band,position,Goalkeeper,493,0.86,1.3443
+Mondrian conformal by age band,position,Attack,1592,0.892,1.4657
+Conformal around no change,age band,26-29,1707,0.9326,1.7113
+Conformal around no change,age band,30+,1221,0.8714,1.7113
+Conformal around no change,age band,21-25,2378,0.8932,1.7113
+Conformal around no change,age band,<21,496,0.7601,1.7113
+Conformal around no change,current value,<1M,1952,0.8817,1.7113
+Conformal around no change,current value,1-5M,2097,0.8808,1.7113
+Conformal around no change,current value,5-20M,1198,0.874,1.7113
+Conformal around no change,current value,>=20M,555,0.9766,1.7113
+Conformal around no change,league group,other leagues,3588,0.893,1.7113
+Conformal around no change,league group,top-5 leagues,2214,0.8821,1.7113
+Conformal around no change,position,Defender,2005,0.9022,1.7113
+Conformal around no change,position,Midfield,1712,0.8779,1.7113
+Conformal around no change,position,Goalkeeper,493,0.8641,1.7113
+Conformal around no change,position,Attack,1592,0.8913,1.7113

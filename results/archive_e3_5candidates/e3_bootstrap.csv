@@ -1,0 +1,2 @@
+best_tuned_model,d_MAE_mean,d_MAE_lo95,d_MAE_hi95,d_RMSLE_mean,d_RMSLE_lo95,d_RMSLE_hi95,dir_acc_mean,dir_acc_lo95,dir_acc_hi95,dir_acc_naive_majority_mean,dir_acc_naive_majority_lo95,dir_acc_naive_majority_hi95
+CatBoost,-394926.9382,-453692.1569,-336781.7883,-0.1001,-0.1066,-0.0938,0.7512,0.7393,0.7638,0.6283,0.6151,0.6415

@@ -1,0 +1,4 @@
+horizon_days,best_model,d_MAE_mean,d_MAE_lo95,d_MAE_hi95,d_RMSLE_mean,d_RMSLE_lo95,d_RMSLE_hi95,dir_acc_mean,dir_acc_lo95,dir_acc_hi95,dir_acc_naive_majority_mean,dir_acc_naive_majority_lo95,dir_acc_naive_majority_hi95
+30,Ridge,6966.3068,6656.3522,7303.8572,0.0016,0.0009,0.0025,,,,,,
+60,CatBoost,150242.346,138413.842,162902.2066,-0.0068,-0.0089,-0.0048,0.7675,0.7476,0.7874,0.4868,0.4627,0.51
+120,CatBoost,199741.0575,179428.1231,220671.6735,-0.0105,-0.0134,-0.0078,0.7807,0.7691,0.7935,0.6143,0.6003,0.6284
