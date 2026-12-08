@@ -22,6 +22,14 @@ models/*.pkl
 # Local zip backup - not committed
 *.zip
 
-# Local rar backup - not committed
+# Local downloads / backups - not committed
 *.rar
+
+
+# Local downloads / backups - not committed
+*.whl
+
+
+# Local downloads / backups - not committed
+*.tar.gz
 

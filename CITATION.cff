@@ -6,6 +6,8 @@ authors:
   - family-names: "Hegazy"
     given-names: "Osman"
 repository-code: "https://github.com/osmanosama227-glitch/Football-player-price-predictor-Research"
+version: "1.0.0"
+date-released: "2026-12-08"
 license: MIT
-# Add: version, date-released, and the paper's DOI/preprint link once available.
+# Add the paper's DOI or preprint link (preferred-citation) once it is public.
 

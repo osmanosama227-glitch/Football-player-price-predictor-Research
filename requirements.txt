@@ -13,7 +13,7 @@ requests==2.34.2
 openpyxl==3.1.5      # reads sofifa2019.xlsx in replicate_paper.py e9
 streamlit            # only for src/app.py (not used by the experiments)
 
-# only for e21 (sequence-model check)
-jax
-jaxlib
-optax
+# only for e21 (sequence-model check); with these versions e21 reproduces results/e21_sequence_model.csv exactly (Python 3.12.3)
+jax==0.12.1
+jaxlib==0.12.1
+optax==0.2.9

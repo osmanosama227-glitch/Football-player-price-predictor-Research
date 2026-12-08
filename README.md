@@ -20,8 +20,8 @@ To explain one player's forecast instead of forecasting it, run the SHAP explore
 | Data | Used for | Where it comes from |
 |------|----------|---------------------|
 | Transfermarkt open dataset (`players`, `player_valuations`, `appearances`) | training, forecasting benchmark | https://github.com/dcaribou/transfermarkt-datasets (CC0 - confirm the licence on that page). Downloaded by `src/download_data.py`. Snapshot used in the paper: valuations up to 12 June 2026, appearances up to 28 June 2026. **Record your download date.** |
-| FE005322 (`final_data.csv`, 10,754 players) | replication of Eissa & Shiha | third-party; **not included** - [add link]. Save as `data/raw/fe005322_final_data.csv` |
-| SoFIFA (`sofifa2019-dataset.xlsx`, 491 players; the year comes from the file name, the snapshot date is not documented) | replication of Eissa & Shiha | third-party; **not included** - [add link]. Save as `data/raw/sofifa2019.xlsx` |
+| FE005322 (`final_data.csv`, 10,754 players) | replication of Eissa & Shiha | third-party; **not included**. Kaggle: <https://www.kaggle.com/datasets/khanghunhnguyntrng/football-players-transfer-fee-prediction-dataset> (`final_data.csv`, Transfermarkt scrape of 10 June 2023). Save as `data/raw/fe005322_final_data.csv` |
+| SoFIFA (`sofifa2019-dataset.xlsx`, 491 players; the year comes from the file name, the snapshot date is not documented) | replication of Eissa & Shiha | third-party; **not included**. The 491-player FIFA 19 / real-world statistics file (53 columns) is listed as OpenML dataset 43604 ("FootballPlayersDataset"): <https://www.openml.org/search?type=data&status=active&id=43604>. Save as `data/raw/sofifa2019.xlsx` (convert from ARFF/CSV if needed; check 491 rows) |
 
 Check the licence of the third-party files before redistributing them. Labels are Transfermarkt market-value
 *estimates*, not transfer fees. API keys (if you use `src/api_football.py`) must stay in environment variables.
@@ -71,7 +71,7 @@ result files in `results/`; `summarize_new_results.py` runs as sent.
 | id | what it does | headline result |
 |----|--------------|-----------------|
 | `short_horizons_scouting.py` e2_short | e2 benchmark at 30 / 60 / 120 days, same models and purged split (`e2_short_horizons.csv`, `e2_short_bootstrap.csv`, `e2_short_target_gaps.csv`) | **Diagnostic only — do not report as short-horizon forecasts.** The dataset keeps one valuation per player per year, and the target is the nearest valuation within ±120 days, so for 30 days the median target gap is 0 days, only 0.14% of targets are really ~30 days after the reference date, and only 1 of 13,426 test values changed. A proper short-horizon test built from *all* valuations is e22 (`short_horizons_true.py`, below). |
-| `short_horizons_scouting.py` e15 | Three evaluation protocols at 365 days (`e15_protocols.csv`): **A** known-player temporal, **B** player-disjoint (20% of players held out entirely, seed 42), **C** newly observed players (first seen after the cutoff) | A: HGB RMSLE 0.473 (n=5,802). B: HGB 0.467 (n=1,189) — no worse than A when the current value is included. C: HGB 0.616 (n=1,246, R² 0.68 vs 0.86); stats-only collapses in C (RMSLE 1.064, R² 0.17). |
+| `short_horizons_scouting.py` e15 | Three evaluation protocols at 365 days (`e15_protocols_pinned_env.csv`, the file behind Table VII of the paper; `e15_protocols.csv` is the Python 3.14 run): **A** known-player temporal, **B** player-disjoint (20% of players held out entirely, seed 42), **C** newly observed players (first seen after the cutoff) | A: HGB RMSLE 0.472 (n=5,802). B: HGB 0.468 (n=1,189) — no worse than A when the current value is included. C: HGB 0.613 (n=1,246, R² 0.69 vs 0.86); stats-only collapses in C (RMSLE 1.062, R² 0.18). |
 | `short_horizons_scouting.py` e6b | SHAP waterfalls for the two e6 players: largest predicted rise and largest predicted fall (`e6b_shap_players.csv`, `e6b_shap_waterfall_*.png`) | Abdoul Koné, age 20, €0.5M → predicted €1.50M, actual €5.0M (age SHAP +0.43). Necip Uysal, age 34, €0.55M → predicted €0.26M, actual €0.20M (age SHAP −0.43). |
 | `src/shap_explorer.py` | Streamlit app: pick **any** player in `dataset.csv` (66,192 rows), pick a reference date, see forecast, actual value and a SHAP waterfall + top-10 table | Tested on Bukayo Saka (€150M → predicted €174.8M, actual €130M) and Erling Haaland (€200M → predicted €211.5M, actual €200M). |
 | `src/research/shap_player.py` | CLI for one player: `python src/research/shap_player.py --player "Bukayo Saka"` (or `--player-id 433177`); saves `results/shap_player_<id>.png/.csv` | Same XGBoost 12-month model as e6/e6b; SHAP is in log-ratio units, log(future / current value). |
@@ -79,8 +79,10 @@ result files in `results/`; `summarize_new_results.py` runs as sent.
 **Note on the app model:** `models/*.joblib` is gitignored, so `best_model.joblib` is *not* in the repo.
 Run `python src/train.py` locally first, otherwise `src/app.py` reports "No trained model found".
 On the 12-month test set the trained models are HistGradientBoosting in both feature sets
-(with current value: MAE €1,984,911, RMSLE 0.473; stats only: MAE €3,669,121, RMSLE 0.883;
-see `models/metrics.csv`). `data/processed/` is also gitignored, so the built datasets
+(with current value: MAE €1,979,292, RMSLE 0.472; stats only: MAE €3,690,325, RMSLE 0.883;
+see `results/e2_horizons.csv`, the file behind Table II of the paper, produced in the pinned environment).
+Retraining with `python src/train.py` on another Python or library version can shift the numbers slightly:
+the Python 3.14 run saved in `models/metrics.csv` gives RMSLE 0.473. `data/processed/` is also gitignored, so the built datasets
 (`dataset_h30.csv`, `dataset_h60.csv`, `dataset_h120.csv`, `dataset_first.csv`, `dataset_h730.csv`)
 are reproducible from `data/raw/` and are not committed.
 
@@ -105,14 +107,14 @@ Run from the repository root (single CPU core; approximate times).
 | `python src/research/experiments_extra.py e18` | 90% prediction intervals (split conformal, CQR, Mondrian) + subgroup coverage [~3 min] | V-F, Table IV |
 | `python src/research/experiments_extra.py e19` | Spearman and top-decile precision (all / under 23) [~5 min] | V-G, Table V |
 | `python src/research/experiments_extra2.py e20` | sampling sensitivity + survivorship (builds `data/processed/candidates_tol365.csv`) [~15 min] | V-H, Table VI |
-| `python src/research/experiments_extra2.py e21` | GRU / MLP sequence-model check (`pip install jax jaxlib optax`) [~10 min] | V-D |
+| `python src/research/experiments_extra2.py e21` | GRU / MLP sequence-model check (needs the pinned `jax`, `jaxlib`, `optax` from `requirements.txt`) [~2 min] | V-D |
 | `python src/research/make_fig2_momentum.py` | Fig. 2 with the age and age + damped momentum baselines (needs e2, e5, e17) | Fig. 2 |
 
 Notes
 - `results/e15_protocols_pinned_env.csv` is a re-run of `e15()` in the pinned environment (Python 3.12, scikit-learn 1.9.1); Table VII of the paper uses it. The Python 3.14 run on the laptop agrees within 0.005 RMSLE.
 - HistGradientBoosting uses an internal random validation split (early stopping is on above 10,000 rows), so RMSLE can move by 0.001-0.002 with row order or library version.
 - Short horizons (30/60/120 days): use e22 below, not e2_short. With one valuation per player per year the e2_short target is the reference valuation itself for 100% / 86% / 54% of test samples.
-- Add to requirements.txt: jax, jaxlib, optax (only for e21).
+- e21 needs `jax`, `jaxlib` and `optax` (pinned in `requirements.txt`); with those versions on Python 3.12.3 it reproduces `results/e21_sequence_model.csv` exactly.
 
 ### e22 — true short horizons and SHAP for named players (paper Section V-J, Fig. 5)
 
